@@ -4,7 +4,7 @@ Send an email and password pair to sign in. When the pair is valid, JWT is retur
 | /auth/signin | POST |
 |---|---|
 
-    Http Body
+    HTTP Message Body
     {
       "email": <string>,
       "password": <string>
@@ -16,7 +16,7 @@ Send an email and password pair to sign up in json format. When the email is not
 | /auth/signup | POST |
 |---|---|
 
-    Http Body
+    HTTP Message Body
     {
       "email": <string>,
       "password": <string>
@@ -29,7 +29,7 @@ Send an email address in body to make server send a temporary reset token to the
 |---|---|
 
 
-    Http Body
+    HTTP Message Body
     {
       "email": <string>
     }
@@ -40,12 +40,12 @@ Send token got from forget password api plus new password to server to reset the
 | /auth/reset | POST |
 |---|---|
 
-
-    Http Body
+    HTTP Message Body
     {
-      "token": <string>, 
-      "password": <string> 
+      "token": <string>,
+      "password": <string>
     }
+
 
 
 
