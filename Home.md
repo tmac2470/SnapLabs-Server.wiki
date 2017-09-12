@@ -18,3 +18,5 @@ The endpoints can be divided into 4 parts:
 * [Investigation(Experiment)](https://github.com/tmac2470/SnapLabs-Server/wiki/Investigation(Experiment))
 * [Result of the experiments](https://github.com/tmac2470/SnapLabs-Server/wiki/Results-of-the-experiments)
 
+Note: a .env template [ [link] ](https://github.com/tmac2470/SnapLabs-Server/wiki/.env-Template) is attached to help developers deploy the server locally.
+
