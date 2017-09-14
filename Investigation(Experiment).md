@@ -7,7 +7,7 @@ Get experiments belonged to all users
     query parameter: 
          afterDate: date(YYYY-MM-DD)
          beforeDate: date(YYYY-MM-DD)
-         sort: lastUpdated, -lastUpdated, author, -author
+         sort: lastUpdated, -lastUpdated, author, -author, -createdate, createdate
          query:
          fields: title, description,serial-number, all
          page: number
